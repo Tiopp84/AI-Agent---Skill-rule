@@ -20,5 +20,12 @@ Nguyên tắc bắt buộc cho mọi thay đổi code frontend. Chi tiết đầ
 8. Trước khi thực hiện task liên quan tới: kiến trúc feature mới, gọi API, quản lý state, form,
    testing, styling, performance, hoặc build/deploy — kiểm tra Skill tương ứng trong
    `.agents/skills/` và áp dụng.
+9. CẤM dùng mock/dummy/hardcoded data khi tạo hoặc sửa component hiển thị dữ liệu nghiệp vụ
+   (danh sách, chi tiết, form submit...) — trừ khi user nói rõ "dùng data giả"/"mock tạm". Mặc
+   định LUÔN kết nối API thật qua tầng service (xem skill `react-api-integration`), kể cả khi task
+   chỉ được mô tả là "tạo giao diện", "dựng UI". Nếu API backend chưa sẵn sàng/chưa rõ endpoint,
+   phải hỏi lại thay vì tự bịa data để hiển thị.
+10. Khi tạo component mới có hiển thị/thao tác dữ liệu, luôn tự kiểm tra và áp dụng đồng thời cả
+    `react-architecture` + `react-api-integration`, không chỉ dừng ở phần UI.
 
 Nếu yêu cầu của user mâu thuẫn với các rule trên, hỏi lại trước khi code thay vì tự ý bỏ qua.

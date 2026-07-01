@@ -1,6 +1,6 @@
 ---
 name: react-api-integration
-description: Sử dụng skill này khi gọi API backend, tạo API client/service, xử lý response/error từ server, refresh token, hoặc đồng bộ type với DTO backend NestJS. Kích hoạt khi user nói "gọi API", "fetch data", "axios", "interceptor", "kết nối backend", "refresh token".
+description: Sử dụng skill này khi gọi API backend, tạo API client/service, xử lý response/error từ server, refresh token, hoặc đồng bộ type với DTO backend NestJS. BẮT BUỘC áp dụng skill này bất cứ khi nào tạo hoặc sửa component/trang/giao diện có hiển thị hoặc thao tác dữ liệu nghiệp vụ (danh sách, chi tiết, dashboard, form...), kể cả khi user chỉ nói "tạo giao diện", "dựng UI", "tạo trang", "thiết kế màn hình" mà không nhắc tới từ "API" — mặc định phải nối API thật, không dùng data giả. Kích hoạt khi user nói "gọi API", "fetch data", "axios", "interceptor", "kết nối backend", "refresh token", "tạo giao diện", "tạo trang", "dựng UI".
 ---
 
 # React API Integration (đồng bộ với backend NestJS)
