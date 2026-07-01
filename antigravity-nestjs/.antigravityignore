@@ -1,0 +1,67 @@
+# .antigravityignore — NestJS project
+# Loại các thư mục/file khỏi phạm vi index/scan của Antigravity agent
+# để giảm token, tăng tốc độ tìm kiếm và tránh nhiễu context.
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+
+# Build output
+dist/
+build/
+out/
+
+# Test coverage & reports
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env & secrets (agent không nên đọc file thật, chỉ .env.example)
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache/
+.eslintcache
+.tsbuildinfo
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# CodeGraph local index (dữ liệu binary, không cần agent đọc trực tiếp)
+.codegraph/
+
+# Docker
+*.pid
+
+# Database dump / migration generated data lớn (tuỳ chỉnh nếu có)
+*.sql
+*.dump
+
+# Uploaded/generated media (nếu project lưu file upload cục bộ)
+uploads/
+public/uploads/
+
+# Package manager lockfile (không cần agent phân tích chi tiết, khá nặng)
+# Bỏ comment nếu muốn loại hẳn khỏi context — nhưng cân nhắc vì đôi khi cần tra version
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Generated docs (nếu có swagger json export, storybook build...)
+swagger-spec.json
+storybook-static/
